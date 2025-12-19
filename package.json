@@ -1,0 +1,23 @@
+{
+  "name": "buildx",
+  "version": "1.0.0",
+  "description": "A modern, clean website for Organic Milk Co., a business selling fresh, organic milk directly to consumers. The site features product showcases, customer testimonials, and an AI-powered recipe generator to inspire customers.",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build"
+  },
+  "author": "",
+  "dependencies": {
+    "@google/genai": "^1.34.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}
